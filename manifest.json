@@ -1,0 +1,11 @@
+{
+    "display_name": "Character Folders",
+    "loading_order": 100,
+    "requires": [],
+    "optional": [],
+    "js": "index.js",
+    "css": "style.css",
+    "author": "Character Folders contributors",
+    "version": "1.0.0",
+    "auto_update": false
+}
